@@ -1,0 +1,6 @@
+{
+  "name": "Event Registration & Manager",
+  "description": "A responsive interface for managing and registering attendees for your event with live Supabase integration and SQL schema export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
